@@ -1,0 +1,77 @@
+name: top10
+
+# TOP 10 semanal do Connexion (vídeo longo 16:9). O n8n dispara todo domingo (repository_dispatch, event_type "top10").
+# O mp4 passa de 100 MB e não cabe no GitHub Pages: vai como artefato (7 dias). No branch "videos" só entra o <id>.json,
+# que o n8n lê para avisar no Slack. Mesmo grupo de concorrência do corte diário (os dois reescrevem o branch videos).
+on:
+  repository_dispatch:
+    types: [top10]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corte
+  cancel-in-progress: false
+
+jobs:
+  top10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependencias
+        timeout-minutes: 15
+        run: |
+          for i in 1 2 3; do
+            curl -sfL --retry 3 --max-time 240 -o /tmp/ff.tar.xz \
+              https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && break
+            echo "download do ffmpeg falhou (tentativa $i)"; sleep 10
+          done
+          if [ -s /tmp/ff.tar.xz ]; then
+            mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+            echo "/tmp/ff/bin" >> "$GITHUB_PATH"; export PATH="/tmp/ff/bin:$PATH"
+          else
+            timeout 120 sudo apt-get update -qq || true
+            timeout 300 sudo apt-get install -y -qq ffmpeg > /dev/null
+          fi
+          ffmpeg -version | head -1
+          for i in 1 2 3; do
+            timeout 300 pip install -q --retries 5 --timeout 30 -r requirements.txt && break; sleep 15
+          done
+
+      - name: Montar e publicar o TOP 10
+        env:
+          JOB: ${{ toJson(github.event.client_payload) }}
+          YT_CONNEXION_CLIENT_ID: ${{ secrets.YT_CONNEXION_CLIENT_ID }}
+          YT_CONNEXION_CLIENT_SECRET: ${{ secrets.YT_CONNEXION_CLIENT_SECRET }}
+          YT_CONNEXION_REFRESH_TOKEN: ${{ secrets.YT_CONNEXION_REFRESH_TOKEN }}
+        run: python3 top10.py
+
+      - name: Guardar o video (artefato)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: top10
+          path: |
+            out/*.mp4
+            out/*.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Publicar o resultado no branch videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/pub
+          if git fetch -q origin videos; then git archive FETCH_HEAD | tar -x -C /tmp/pub; fi
+          cp out/*.json /tmp/pub/ 2>/dev/null || true
+          rm -f /tmp/pub/historico_add.json
+          cd /tmp/pub
+          git init -q -b videos
+          git config user.name "qcfe-render"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -q -m "top10 $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" videos
