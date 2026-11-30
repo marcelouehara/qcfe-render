@@ -26,8 +26,10 @@ FACE_LIMIT = 0.12  # rosto mais largo que 12% da tela = câmera em tela cheia
 ALVO, MINIMO, MAXIMO = 75.0, 65.0, 90.0  # duração do corte em segundos (TikTok só monetiza acima de 1 min)
 # Canais: "qcfe" (Que Corte Foi Esse: 65-90 s, YouTube + TikTok + Instagram) e "connexion" (@ConnexionCortesGTA6:
 # Shorts curtos de 20-45 s, só YouTube, teste de formato a partir de 25/11/2026). O n8n manda "canal" no job.
-FORMATOS = {"qcfe": (75.0, 65.0, 90.0), "connexion": (35.0, 20.0, 45.0)}
-YT_PREFIXO = {"qcfe": "YT_", "connexion": "YT_CONNEXION_"}  # secrets do YouTube de cada canal
+# 30/11/2026: o QCFE também passou ao formato curto (só TikTok e Instagram; YouTube desligado): 75 s tinha 2 views de
+# mediana no YouTube e no TikTok. O formato longo (65-90 s, compilação) segue disponível como "qcfe_longo".
+FORMATOS = {"qcfe": (35.0, 20.0, 45.0), "connexion": (35.0, 20.0, 45.0), "qcfe_longo": (75.0, 65.0, 90.0)}
+YT_PREFIXO = {"qcfe": "YT_", "qcfe_longo": "YT_", "connexion": "YT_CONNEXION_"}  # secrets do YouTube de cada canal
 
 
 def janela(offset: float, dur: float) -> tuple[float, float]:
@@ -235,7 +237,7 @@ def main():
     jid = job["id"]
     canal = job.get("canal", "qcfe")
     ALVO, MINIMO, MAXIMO = FORMATOS[canal]
-    curto = canal == "connexion"
+    curto = MAXIMO <= 45
     print("canal:", canal, f"({MINIMO:.0f}-{MAXIMO:.0f} s)", flush=True)
     out = HERE / "out"
     out.mkdir(exist_ok=True)
