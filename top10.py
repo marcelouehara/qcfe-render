@@ -85,20 +85,61 @@ def segmento_clipe(src: str, png: Path, out: Path):
     run("-i", src, "-i", str(png), "-filter_complex", vf, "-map", "[o]", "-map", "0:a?", *ENC, str(out))
 
 
-def capa(src: str, out: Path, periodo: str, streamer: str):
-    """Capa 1280x720: quadro do #1 escurecido e 'TOP 10 / GTA 6 DA SEMANA'."""
-    q = Path("/tmp/capa_q.jpg")
-    meio = max(1.0, corte.duracao(src) / 2)
-    run("-ss", f"{meio:.1f}", "-i", src, "-frames:v", "1", "-vf", "scale=1280:720", str(q))
-    im = Image.open(q).convert("RGB").filter(ImageFilter.GaussianBlur(2))
-    im = Image.blend(im, Image.new("RGB", im.size, PRETO), .45)
+def momento(c: dict) -> float:
+    """Segundo, dentro do arquivo baixado, em que o momento do clipe acontece (o trecho da VOD começa antes dele)."""
+    dur = float(c.get("duration") or 30)
+    ini = corte.janela(float(c["vod_offset"]), dur)[0] if c.get("_vod") else 0.0
+    inicio_clipe = float(c["vod_offset"]) - ini if c.get("_vod") else 0.0
+    return inicio_clipe + dur * .6
+
+
+def _rosto(png: Path):
+    """Maior rosto do quadro (1920x1080): (centro x, centro y, largura) ou None."""
+    import cv2
+    img = cv2.imread(str(png))
+    small = cv2.resize(img, (960, 540))
+    det = cv2.FaceDetectorYN.create(corte.MODEL, "", (960, 540), 0.6)
+    _, faces = det.detect(small)
+    if faces is None or not len(faces):
+        return None
+    fx, fy, fw, fh = max(faces, key=lambda r: r[2])[:4]
+    return (fx + fw / 2) * 2, (fy + fh / 2) * 2, fw * 2
+
+
+def capa(src: str, out: Path, periodo: str, streamer: str, t: float):
+    """Capa 1280x720: jogo escurecido no fundo, rosto do streamer em close à direita (câmera recortada do quadro do
+    momento) e 'TOP 10 / GTA 6 DA SEMANA' à esquerda. Sem câmera detectada, só o texto sobre o quadro."""
+    q = Path("/tmp/capa_q.png")
+    t = min(max(.5, t), max(.5, corte.duracao(src) - .5))
+    run("-ss", f"{t:.2f}", "-i", src, "-frames:v", "1", "-vf", "scale=1920:1080", str(q))
+    quadro = Image.open(q).convert("RGB")
+    im = quadro.resize((1280, 720)).filter(ImageFilter.GaussianBlur(4))
+    im = Image.blend(im, Image.new("RGB", im.size, PRETO), .55)
+    cam = corte.achar_cam(src, None)
+    rosto_xy = _rosto(q) if cam else None
+    if cam:
+        x, y, w, h = (float(v) for v in cam.split(","))
+        if rosto_xy:  # centraliza no rosto, com ombros (lado = 3,2x a largura do rosto, sem sair da câmera)
+            cx, cy, fw = rosto_xy
+            lado = min(max(fw * 3.2, h * .5), min(w, h))
+            cx = min(max(cx, x + lado / 2), x + w - lado / 2)
+            cy = min(max(cy + fw * .25, y + lado / 2), y + h - lado / 2)
+        else:
+            lado = min(w, h) * .9
+            cx, cy = x + w / 2, y + h / 2
+        box = [max(0, cx - lado / 2), max(0, cy - lado / 2), min(1920, cx + lado / 2), min(1080, cy + lado / 2)]
+        rosto = quadro.crop([int(v) for v in box]).resize((600, 600))
+        moldura = Image.new("RGB", (616, 616), VERDE)
+        moldura.paste(rosto, (8, 8))
+        im.paste(moldura, (640, 52))
     d = ImageDraw.Draw(im)
-    d.text((60, 70), "TOP 10", font=f(230), fill=VERDE, anchor="la", stroke_width=6, stroke_fill=PRETO)
-    d.text((66, 360), "MOMENTOS DE GTA 6", font=f(92), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
-    d.text((66, 470), "DA SEMANA", font=f(92), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
-    d.text((66, 610), f"#1 {nome(streamer)}  ·  {periodo}", font=f(48), fill=VERDE, anchor="la", stroke_width=4,
+    d.text((48, 50), "TOP 10", font=f(200), fill=VERDE, anchor="la", stroke_width=6, stroke_fill=PRETO)
+    d.text((54, 300), "MOMENTOS", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
+    d.text((54, 400), "DE GTA 6", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
+    d.text((54, 500), "DA SEMANA", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
+    d.text((54, 640), f"#1 {nome(streamer)}  ·  {periodo}", font=f(44), fill=VERDE, anchor="la", stroke_width=4,
            stroke_fill=PRETO)
-    im.save(out, "JPEG", quality=88)
+    im.save(out, "JPEG", quality=90)
 
 
 def main():
@@ -118,6 +159,7 @@ def main():
             continue
         src = str(tmp / f"src_{i}.mp4")
         erro = corte.baixar(c, src)
+        c["_vod"] = not erro
         if erro:  # sem VOD pública: o próprio clipe
             r = subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "best[height<=1080]", "--force-overwrites",
                                 "-o", src, c["url"]], capture_output=True, text=True)
@@ -168,7 +210,7 @@ def main():
     total = corte.duracao(video)
     um = ranking[0][1]
     jpg = out / f"{jid}.jpg"
-    capa(um[1], jpg, periodo, um[0]["streamer"])
+    capa(um[1], jpg, periodo, um[0]["streamer"], momento(um[0]))
 
     streamers = sorted({c["streamer"] for _, (c, _) in ranking}, key=lambda s: -sum(
         int(c.get("views") or 0) for _, (c, _) in ranking if c["streamer"] == s))
