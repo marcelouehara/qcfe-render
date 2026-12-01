@@ -28,6 +28,12 @@ FONTE = str(HERE / "fonts" / "Anton-Regular.ttf")
 W, H, FPS = 1920, 1080, 30
 VERDE, BRANCO, PRETO = (34, 229, 91), (255, 255, 255), (8, 10, 16)
 CARTELA, ABERTURA, FAIXA = 2.5, 3.5, 5.0  # segundos
+# Música de fundo bem baixa (pedido de 30/11/2026): "If I Had a Chicken", Kevin MacLeod, CC BY 4.0. Sem o arquivo, o
+# vídeo sai sem música. O crédito exigido pela licença entra na descrição.
+MUSICA = HERE / "musica" / "if_i_had_a_chicken.mp3"
+VOLUME_MUSICA = 0.06  # ~ -24 dB sob a fala dos streamers
+CREDITO_MUSICA = ("Música: \"If I Had a Chicken\" Kevin MacLeod (incompetech.com)\n"
+                  "Licensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/")
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
 
@@ -206,8 +212,16 @@ def main():
     lista = tmp / "lista.txt"
     lista.write_text("".join(f"file '{p}'\n" for p in partes))
     video = out / f"{jid}.mp4"
-    run("-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", "-movflags", "+faststart", str(video))
-    total = corte.duracao(video)
+    com_musica = MUSICA.exists()
+    destino = tmp / "sem_musica.mp4" if com_musica else video
+    run("-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", "-movflags", "+faststart", str(destino))
+    total = corte.duracao(destino)
+    if com_musica:  # música em loop, bem baixa, com fade no começo e no fim; o vídeo é copiado sem recodificar
+        run("-i", str(destino), "-stream_loop", "-1", "-i", str(MUSICA), "-filter_complex",
+            f"[1:a]volume={VOLUME_MUSICA},afade=t=in:d=2,afade=t=out:st={max(0, total - 4):.1f}:d=4[m];"
+            "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+            "-movflags", "+faststart", str(video))
     um = ranking[0][1]
     jpg = out / f"{jid}.jpg"
     capa(um[1], jpg, periodo, um[0]["streamer"], momento(um[0]))
@@ -219,7 +233,8 @@ def main():
     desc = (f"Os {n} momentos mais vistos das lives de GTA 6 da semana ({periodo}), do #{n} ao #1, escolhidos pelas views dos "
             f"clipes na Twitch.\n\n" + "\n".join(f"{tempo(s)} {nome_}" for s, nome_ in capitulos) +
             "\n\nCréditos (assista às lives):\n" + "\n".join(f"{s}: https://twitch.tv/{s}" for s in streamers) +
-            "\n\nTodo domingo um TOP 10 novo. Os Shorts diários estão no canal.\n\n#gta6 #gtavi #gta #cortes #top10")
+            "\n\nTodo domingo um TOP 10 novo. Os Shorts diários estão no canal.\n\n" +
+            (CREDITO_MUSICA + "\n\n" if com_musica else "") + "#gta6 #gtavi #gta #cortes #top10")
     tags = ["gta 6", "gta vi", "gta 6 momentos", "top 10 gta 6", "cortes gta 6", "melhores momentos gta 6"] + streamers
     yt = None
     if not job.get("teste") and os.environ.get("YT_CONNEXION_REFRESH_TOKEN"):
