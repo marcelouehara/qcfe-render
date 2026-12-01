@@ -32,6 +32,12 @@ Escreva em português do Brasil, com acentuação e ortografia corretas (ex.: "v
 Responda so JSON: {{"titulo": "...", "gancho": "..."}}"""
 
 
+# Título/gancho nunca podem falar do processo (transcrição, imagens, falta de fala): incidente do Futebol Raiz, 01/12/2026
+META = re.compile(r"transcri|\bn[aã]o h[aá] (fala|[aá]udio|contexto)|sem (fala|[aá]udio|contexto)|\bquadros?\b|nas imagens|"
+                  r"\bimagens? (mostra|n[aã]o)|n[aã]o ([eé] poss[ií]vel|consigo|d[aá] para)|insuficiente|gemini|\bcomo ia\b|"
+                  r"t[ií]tulo:|gancho:|[{}]", re.I)
+
+
 def quadros(video: str, duracao: float) -> list[bytes]:
     out = []
     for f in (0.25, 0.5, 0.75):
@@ -60,6 +66,8 @@ def gerar(streamer: str, titulo_twitch: str, fala: str, imagens: list[bytes]) ->
                 d = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
                 titulo = re.sub(r"\s+", " ", str(d.get("titulo", ""))).strip().strip('"')
                 gancho = re.sub(r"\s+", " ", str(d.get("gancho", ""))).strip().strip('"').upper()
+                if META.search(titulo) or META.search(gancho):
+                    break  # falou do processo em vez do momento: tenta o próximo modelo (no fim, título da Twitch)
                 if 8 <= len(titulo) <= 80 and 3 <= len(gancho) <= 45:
                     return {"titulo": titulo[:70], "gancho": gancho, "modelo": modelo}
                 break  # resposta fora do formato: tenta o próximo modelo
