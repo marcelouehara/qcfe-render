@@ -1,0 +1,39 @@
+{
+ "id": "20261204-1601-548",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "ThankfulPiliableSnailMcaT-EyxV5VqmeueFG3Pn",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "Errou por pouco",
+  "url": "https://www.twitch.tv/alanzoka/clip/ThankfulPiliableSnailMcaT-EyxV5VqmeueFG3Pn",
+  "video_id": "2942407120",
+  "views": 14,
+  "vod_offset": 13727,
+  "ia": {
+   "titulo": "Alanzoka confronta NPC na estrada no GTA 6",
+   "gancho": "O QUE ELE VAI FAZER",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka confronta NPC na estrada no GTA 6",
+  "legenda": "Alanzoka confronta NPC na estrada no GTA 6\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka confronta NPC na estrada no GTA 6",
+  "descricao_yt": "Alanzoka confronta NPC na estrada no GTA 6\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

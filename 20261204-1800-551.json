@@ -1,0 +1,39 @@
+{
+ "id": "20261204-1800-551",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1428,120,460,256",
+  "clip_id": "SlipperyShortTofuSoBayed-jy-0I2sme7aVoJSo",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "hayashii",
+  "title": "Reação risada 75/100",
+  "url": "https://www.twitch.tv/hayashii/clip/SlipperyShortTofuSoBayed-jy-0I2sme7aVoJSo",
+  "video_id": "2948472848",
+  "views": 10,
+  "vod_offset": 15565,
+  "ia": {
+   "titulo": "Hayashii esperava 300 mil e recebeu só 120 mil",
+   "gancho": "QUANTO FOI O PAGAMENTO",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Hayashii esperava 300 mil e recebeu só 120 mil",
+  "legenda": "Hayashii esperava 300 mil e recebeu só 120 mil\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes",
+  "titulo_yt": "Hayashii esperava 300 mil e recebeu só 120 mil | Hayashii GTA 6",
+  "descricao_yt": "Hayashii esperava 300 mil e recebeu só 120 mil\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "hayashii"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

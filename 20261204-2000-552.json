@@ -1,0 +1,39 @@
+{
+ "id": "20261204-2000-552",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "SavoryCarefulMeatloafAMPTropPunch-s_Mrtla82ZyJDvt6",
+  "duration": 26.567,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "CENTRO DE ARTES DE VICE CITY",
+  "url": "https://www.twitch.tv/cellbit/clip/SavoryCarefulMeatloafAMPTropPunch-s_Mrtla82ZyJDvt6",
+  "video_id": "2948251172",
+  "views": 38,
+  "vod_offset": 25168,
+  "ia": {
+   "titulo": "Cellbit fica confuso procurando o metrô",
+   "gancho": "O METRÔ TÁ SUBINDO?",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit fica confuso procurando o metrô",
+  "legenda": "Cellbit fica confuso procurando o metrô\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit fica confuso procurando o metrô | Cellbit GTA 6",
+  "descricao_yt": "Cellbit fica confuso procurando o metrô\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

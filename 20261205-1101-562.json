@@ -1,0 +1,39 @@
+{
+ "id": "20261205-1101-562",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "SleepyStormyFlamingoCurseLit--mTgBtlao3NWtKsz",
+  "duration": 30.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "Clip",
+  "url": "https://www.twitch.tv/cellbit/clip/SleepyStormyFlamingoCurseLit--mTgBtlao3NWtKsz",
+  "video_id": "2949184854",
+  "views": 61,
+  "vod_offset": 23018,
+  "ia": {
+   "titulo": "Cellbit faz missão no aeroporto e vê algo na janela",
+   "gancho": "O QUE TINHA ALI",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit faz missão no aeroporto e vê algo na janela",
+  "legenda": "Cellbit faz missão no aeroporto e vê algo na janela\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit faz missão no aeroporto e vê algo na janela | Cellbit GTA 6",
+  "descricao_yt": "Cellbit faz missão no aeroporto e vê algo na janela\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}
