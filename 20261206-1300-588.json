@@ -1,0 +1,39 @@
+{
+ "id": "20261206-1300-588",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "IcyAttractiveDinosaurHumbleLife-u5irQeJPtjAzQYgj",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "mano?",
+  "url": "https://www.twitch.tv/cellbit/clip/IcyAttractiveDinosaurHumbleLife-u5irQeJPtjAzQYgj",
+  "video_id": "2950343232",
+  "views": 81,
+  "vod_offset": 28362,
+  "ia": {
+   "titulo": "Cellbit jogando a Missão de Drone",
+   "gancho": "ESSA MISSÃO DE DRONE",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit jogando a Missão de Drone",
+  "legenda": "Cellbit jogando a Missão de Drone\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit jogando a Missão de Drone | Cellbit GTA 6",
+  "descricao_yt": "Cellbit jogando a Missão de Drone\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

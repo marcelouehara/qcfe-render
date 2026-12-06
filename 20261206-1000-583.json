@@ -1,0 +1,39 @@
+{
+ "id": "20261206-1000-583",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1428,120,460,256",
+  "clip_id": "LitigiousBovineDolphinShadyLulu-YowLa16sAMenvEMs",
+  "duration": 31.867,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "hayashii",
+  "title": "Tem susto até no GTA",
+  "url": "https://www.twitch.tv/hayashii/clip/LitigiousBovineDolphinShadyLulu-YowLa16sAMenvEMs",
+  "video_id": "2950525965",
+  "views": 37,
+  "vod_offset": 12487,
+  "ia": {
+   "titulo": "Hayashii reage: Eu não negocio com terroristas",
+   "gancho": "NÃO NEGOCIO COM TERRORISTAS",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Hayashii reage: Eu não negocio com terroristas",
+  "legenda": "Hayashii reage: Eu não negocio com terroristas\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes",
+  "titulo_yt": "Hayashii reage: Eu não negocio com terroristas | Hayashii GTA 6",
+  "descricao_yt": "Hayashii reage: Eu não negocio com terroristas\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "hayashii"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

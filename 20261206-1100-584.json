@@ -1,0 +1,39 @@
+{
+ "id": "20261206-1100-584",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "AliveSpotlessTeaStinkyCheese-N54crIZ9JjNh4INF",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "QUE SUSTO",
+  "url": "https://www.twitch.tv/cellbit/clip/AliveSpotlessTeaStinkyCheese-N54crIZ9JjNh4INF",
+  "video_id": "2950343232",
+  "views": 279,
+  "vod_offset": 15052,
+  "ia": {
+   "titulo": "Cellbit se assusta na missão da vidente",
+   "gancho": "O QUE FOI ISSO",
+   "modelo": "gemini-flash-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit se assusta na missão da vidente",
+  "legenda": "Cellbit se assusta na missão da vidente\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit se assusta na missão da vidente | Cellbit GTA 6",
+  "descricao_yt": "Cellbit se assusta na missão da vidente\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

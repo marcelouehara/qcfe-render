@@ -1,0 +1,39 @@
+{
+ "id": "20261205-2200-578",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "EagerHelpfulGazelleTooSpicy-dZD4Hz4NBfU7VYGj",
+  "duration": 45.002,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "ster",
+  "title": "what's happening",
+  "url": "https://www.twitch.tv/ster/clip/EagerHelpfulGazelleTooSpicy-dZD4Hz4NBfU7VYGj",
+  "video_id": "2938565058",
+  "views": 9,
+  "vod_offset": 14099,
+  "ia": {
+   "titulo": "Ster tenta ir para a próxima estação!",
+   "gancho": "O QUE ESTÁ ACONTECENDO",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Ster tenta ir para a próxima estação!",
+  "legenda": "Ster tenta ir para a próxima estação!\n\nCorte da live do ster na Twitch (twitch.tv/ster)\n\n#gta6 #gtavi #gta #ster #cortes",
+  "titulo_yt": "Ster tenta ir para a próxima estação! | Ster GTA 6",
+  "descricao_yt": "Ster tenta ir para a próxima estação!\n\nCorte da live do ster na Twitch (twitch.tv/ster)\n\n#gta6 #gtavi #gta #ster #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "ster"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261205-2000-574",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "IgnorantSmokyOrangeWOOP-bDbDhNxUIuGRx5JE",
+  "duration": 40.466667,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "UM JATOOOOOO 😯😯",
+  "url": "https://www.twitch.tv/cellbit/clip/IgnorantSmokyOrangeWOOP-bDbDhNxUIuGRx5JE",
+  "video_id": "2949184854",
+  "views": 16,
+  "vod_offset": 32046,
+  "ia": {
+   "titulo": "Cellbit pousa um jato na beira da estrada",
+   "gancho": "OLHA O QUE ACONTECEU",
+   "modelo": "gemini-flash-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit pousa um jato na beira da estrada",
+  "legenda": "Cellbit pousa um jato na beira da estrada\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit pousa um jato na beira da estrada | Cellbit GTA 6",
+  "descricao_yt": "Cellbit pousa um jato na beira da estrada\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "20261206-1400-590",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "LittleDarkPicklesGOWSkull-KdOcQU-1IvNrKAQ8",
+  "duration": 30.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "CARRO DELETADO",
+  "url": "https://www.twitch.tv/cellbit/clip/LittleDarkPicklesGOWSkull-KdOcQU-1IvNrKAQ8",
+  "video_id": "2950343232",
+  "views": 63,
+  "vod_offset": 40030,
+  "ia": {
+   "titulo": "Cellbit pede o helicóptero pertinho na fuga no GTA",
+   "gancho": "OLHA O QUE ACONTECEU",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit pede o helicóptero pertinho na fuga no GTA",
+  "legenda": "Cellbit pede o helicóptero pertinho na fuga no GTA\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit pede o helicóptero pertinho na fuga no GTA",
+  "descricao_yt": "Cellbit pede o helicóptero pertinho na fuga no GTA\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": [
+  {
+   "clip_id": "FastLazySalsifyTriHard-RLx1vAgApGQwysH1",
+   "motivo": "so_camera"
+  }
+ ]
+}
