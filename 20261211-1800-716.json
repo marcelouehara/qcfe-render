@@ -1,0 +1,39 @@
+{
+ "id": "20261211-1800-716",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1644,296,266,460",
+  "clip_id": "AstuteRacyHornetDuDudu-RPDgMqu86oWQz-DR",
+  "duration": 29.973,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "thedarkness",
+  "title": "AO VIVO - THE GAME AWARDS + GTA VI",
+  "url": "https://www.twitch.tv/thedarkness/clip/AstuteRacyHornetDuDudu-RPDgMqu86oWQz-DR",
+  "video_id": null,
+  "views": 5,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "thedarkness reage ao vivo ao The Game Awards",
+   "gancho": "REAGINDO AO GAME AWARDS",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "thedarkness reage ao vivo ao The Game Awards",
+  "legenda": "thedarkness reage ao vivo ao The Game Awards\n\nCorte da live do thedarkness na Twitch (twitch.tv/thedarkness)\n\n#gta6 #gtavi #gta #thedarkness #cortes",
+  "titulo_yt": "thedarkness reage ao vivo ao The Game Awards | Thedarkness GTA 6",
+  "descricao_yt": "thedarkness reage ao vivo ao The Game Awards\n\nCorte da live do thedarkness na Twitch (twitch.tv/thedarkness)\n\n#gta6 #gtavi #gta #thedarkness #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "thedarkness"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

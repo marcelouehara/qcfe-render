@@ -1,0 +1,39 @@
+{
+ "id": "20261212-1000-728",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "WittyGracefulClipsmomCmonBruh-d2fE6BMJ5t_5wgDg",
+  "duration": 35.015,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "Barbeiro demais",
+  "url": "https://www.twitch.tv/alanzoka/clip/WittyGracefulClipsmomCmonBruh-d2fE6BMJ5t_5wgDg",
+  "video_id": "2934932597",
+  "views": 7,
+  "vod_offset": 19510,
+  "ia": {
+   "titulo": "Alanzoka tentando dar grau de moto",
+   "gancho": "ELE TENTOU DAR GRAU",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka tentando dar grau de moto",
+  "legenda": "Alanzoka tentando dar grau de moto\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka tentando dar grau de moto | Alanzoka GTA 6",
+  "descricao_yt": "Alanzoka tentando dar grau de moto\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

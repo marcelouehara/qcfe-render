@@ -1,0 +1,39 @@
+{
+ "id": "20261211-1700-714",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1428,120,460,256",
+  "clip_id": "SquareAgitatedClipsdadStoneLightning-Glt-c_xej1UaR_MI",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "hayashii",
+  "title": "Já peguei em todas...",
+  "url": "https://www.twitch.tv/hayashii/clip/SquareAgitatedClipsdadStoneLightning-Glt-c_xej1UaR_MI",
+  "video_id": "2954329599",
+  "views": 3,
+  "vod_offset": 6715,
+  "ia": {
+   "titulo": "Hayashii tenta resolver o enigma dos símbolos",
+   "gancho": "QUAL É O SÍMBOLO CERTO?",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Hayashii tenta resolver o enigma dos símbolos",
+  "legenda": "Hayashii tenta resolver o enigma dos símbolos\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes",
+  "titulo_yt": "Hayashii tenta resolver o enigma dos símbolos | Hayashii GTA 6",
+  "descricao_yt": "Hayashii tenta resolver o enigma dos símbolos\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "hayashii"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

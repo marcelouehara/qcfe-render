@@ -1,0 +1,39 @@
+{
+ "id": "20261211-1300-711",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "0,124,500,276",
+  "clip_id": "EnticingJoyousMarjoramSeemsGood-oxykduXwSKqnJIYD",
+  "duration": 25.088,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "xarola_",
+  "title": "mulher 1",
+  "url": "https://www.twitch.tv/xarola_/clip/EnticingJoyousMarjoramSeemsGood-oxykduXwSKqnJIYD",
+  "video_id": "2952311898",
+  "views": 5,
+  "vod_offset": 12590,
+  "ia": {
+   "titulo": "xarola_ viu a funcionária largar o trabalho",
+   "gancho": "ELA NÃO AGUENTOU",
+   "modelo": "gemini-flash-latest"
+  }
+ },
+ "posts": {
+  "titulo": "xarola_ viu a funcionária largar o trabalho",
+  "legenda": "xarola_ viu a funcionária largar o trabalho\n\nCorte da live do xarola_ na Twitch (twitch.tv/xarola_)\n\n#gta6 #gtavi #gta #xarola #cortes",
+  "titulo_yt": "xarola_ viu a funcionária largar o trabalho | Xarola_ GTA 6",
+  "descricao_yt": "xarola_ viu a funcionária largar o trabalho\n\nCorte da live do xarola_ na Twitch (twitch.tv/xarola_)\n\n#gta6 #gtavi #gta #xarola #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "xarola_"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

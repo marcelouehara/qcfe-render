@@ -1,0 +1,39 @@
+{
+ "id": "20261211-1200-706",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1428,120,460,256",
+  "clip_id": "RelentlessIgnorantButterflyGOWSkull-YB1ayIzWUikur6tC",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "hayashii",
+  "title": "Não é o que...",
+  "url": "https://www.twitch.tv/hayashii/clip/RelentlessIgnorantButterflyGOWSkull-YB1ayIzWUikur6tC",
+  "video_id": "2954329599",
+  "views": 4,
+  "vod_offset": 6645,
+  "ia": {
+   "titulo": "Hayashii reagindo à tradução bizarra do jogo!",
+   "gancho": "QUE TRADUÇÃO É ESSA",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Hayashii reagindo à tradução bizarra do jogo!",
+  "legenda": "Hayashii reagindo à tradução bizarra do jogo!\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes",
+  "titulo_yt": "Hayashii reagindo à tradução bizarra do jogo! | Hayashii GTA 6",
+  "descricao_yt": "Hayashii reagindo à tradução bizarra do jogo!\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "hayashii"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}
