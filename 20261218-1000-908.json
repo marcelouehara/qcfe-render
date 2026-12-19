@@ -1,0 +1,39 @@
+{
+ "id": "20261218-1000-908",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "TubularArtsyKimchiCoolStoryBro-qmL6dYYsU4D8kz4z",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "Transito de São Paulo",
+  "url": "https://www.twitch.tv/alanzoka/clip/TubularArtsyKimchiCoolStoryBro-qmL6dYYsU4D8kz4z",
+  "video_id": "2932200023",
+  "views": 7,
+  "vod_offset": 18549,
+  "ia": {
+   "titulo": "Alanzoka foge da policia e atropela todo mundo no GTA",
+   "gancho": "FUGA DA POLICIA",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka foge da policia e atropela todo mundo no GTA",
+  "legenda": "Alanzoka foge da policia e atropela todo mundo no GTA\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka foge da policia e atropela todo mundo no GTA",
+  "descricao_yt": "Alanzoka foge da policia e atropela todo mundo no GTA\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

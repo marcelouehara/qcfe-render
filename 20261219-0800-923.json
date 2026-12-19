@@ -1,0 +1,44 @@
+{
+ "id": "20261219-0800-923",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "PuzzledCoweringSandwichKappa-n65n3-SgY5LTbUvH",
+  "duration": 31.067,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "jason encontrando lucia",
+  "url": "https://www.twitch.tv/cellbit/clip/PuzzledCoweringSandwichKappa-n65n3-SgY5LTbUvH",
+  "video_id": "2949184854",
+  "views": 2,
+  "vod_offset": 22116,
+  "ia": {
+   "titulo": "Cellbit encontra a gatinha no GTA 6 e diz que é ele",
+   "gancho": "SOU EU",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit encontra a gatinha no GTA 6 e diz que é ele",
+  "legenda": "Cellbit encontra a gatinha no GTA 6 e diz que é ele\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit encontra a gatinha no GTA 6 e diz que é ele",
+  "descricao_yt": "Cellbit encontra a gatinha no GTA 6 e diz que é ele\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "ZEmOPmkXD7w",
+  "url": "https://www.youtube.com/shorts/ZEmOPmkXD7w",
+  "publicar_em": "2026-12-19T14:00:00Z"
+ },
+ "pulados": []
+}

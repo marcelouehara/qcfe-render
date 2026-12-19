@@ -1,0 +1,73 @@
+{
+ "id": "top10-teste-20261130",
+ "tipo": "top10",
+ "teste": true,
+ "pulados": [],
+ "status": "ok",
+ "duracao": 500.9,
+ "titulo_yt": "TOP 10 MOMENTOS DE GTA 6 DA SEMANA (24/11 a 30/11) | Alanzoka, Cellbit e mais",
+ "descricao_yt": "Os 10 momentos mais vistos das lives de GTA 6 da semana (24/11 a 30/11), do #10 ao #1, escolhidos pelas views dos clipes na Twitch.\n\n0:00 Abertura\n0:03 #10 hayashii: SUJINHA NO GTA VI\n0:56 #9 move_mind: GTAVI EP 7 EASTER EGGGGS CARROS E LOCAIS OMG - GTA RP HOJE COM CARROS NOVOS\n1:48 #8 thedarkness: DIA DE COMPRAR MONITOR !BlackFridaySSG\n2:21 #7 facada: facada no GTA 6\n3:23 #6 thedarkness: É O CHUPA C* FANTASMA!\n4:26 #5 move_mind: GTAVI EP 6 PRIMEIRA VEZ EM VICE CITY - GTA RP CARROS NOVOS\n5:18 #4 cellbit: ó o raio\n5:51 #3 cellbit: JASON REI DO INFERNO\n6:25 #2 alanzoka: O cara pelado mano\n7:18 #1 alanzoka: Black no Kabum\n\nCréditos (assista às lives):\nalanzoka: https://twitch.tv/alanzoka\ncellbit: https://twitch.tv/cellbit\nmove_mind: https://twitch.tv/move_mind\nthedarkness: https://twitch.tv/thedarkness\nfacada: https://twitch.tv/facada\nhayashii: https://twitch.tv/hayashii\n\nTodo domingo um TOP 10 novo. Os Shorts diários estão no canal.\n\n#gta6 #gtavi #gta #cortes #top10",
+ "youtube": null,
+ "clipes": [
+  {
+   "pos": 1,
+   "clip_id": "TubularProudMuleSaltBae-iOdQKPfUngadf0O9",
+   "streamer": "alanzoka",
+   "views": 7199
+  },
+  {
+   "pos": 2,
+   "clip_id": "SullenShinyOstrichDansGame-7fFnelrHvbga5iYK",
+   "streamer": "alanzoka",
+   "views": 5595
+  },
+  {
+   "pos": 3,
+   "clip_id": "FuriousYawningOcelotDancingBanana-ToZV_oZcldH9-WMU",
+   "streamer": "cellbit",
+   "views": 4043
+  },
+  {
+   "pos": 4,
+   "clip_id": "SillySuperMonitorPeanutButterJellyTime-Y4hW09PstV7jhy-p",
+   "streamer": "cellbit",
+   "views": 2094
+  },
+  {
+   "pos": 5,
+   "clip_id": "SavageGleamingNuggetsDendiFace-fEWTOp3JBv3E_njD",
+   "streamer": "move_mind",
+   "views": 2089
+  },
+  {
+   "pos": 6,
+   "clip_id": "EsteemedAmericanChickpeaBuddhaBar-OjstdtJWJQYZfTJO",
+   "streamer": "thedarkness",
+   "views": 1477
+  },
+  {
+   "pos": 7,
+   "clip_id": "CogentViscousPassionfruitShazBotstix-N9ph-gTBn1mYGp46",
+   "streamer": "facada",
+   "views": 1046
+  },
+  {
+   "pos": 8,
+   "clip_id": "ManlyPleasantArtichokeSpicyBoy-PtEa5jSxD1NB7w0J",
+   "streamer": "thedarkness",
+   "views": 687
+  },
+  {
+   "pos": 9,
+   "clip_id": "CloudyHealthySpiderWoofer-x6Fv_OoLaIaiFLAY",
+   "streamer": "move_mind",
+   "views": 640
+  },
+  {
+   "pos": 10,
+   "clip_id": "DiligentExpensiveSheepStinkyCheese-YBewH1WKdmDSuj3h",
+   "streamer": "hayashii",
+   "views": 599
+  }
+ ]
+}

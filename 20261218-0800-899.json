@@ -1,0 +1,44 @@
+{
+ "id": "20261218-0800-899",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1428,120,460,256",
+  "clip_id": "StylishSparklySoybeanPermaSmug-fLxGruwcGBto7yHr",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "hayashii",
+  "title": "É HORA DE COMEÇAR O FIM! | !Kaspersky !Alura !Monster !Pix !Vods",
+  "url": "https://www.twitch.tv/hayashii/clip/StylishSparklySoybeanPermaSmug-fLxGruwcGBto7yHr",
+  "video_id": "2957138469",
+  "views": 12,
+  "vod_offset": 13718,
+  "ia": {
+   "titulo": "Hayashii trabalhando como segurança",
+   "gancho": "TRABALHO DE SEGURANÇA",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Hayashii trabalhando como segurança",
+  "legenda": "Hayashii trabalhando como segurança\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes",
+  "titulo_yt": "Hayashii trabalhando como segurança | Hayashii GTA 6",
+  "descricao_yt": "Hayashii trabalhando como segurança\n\nCorte da live do hayashii na Twitch (twitch.tv/hayashii)\n\n#gta6 #gtavi #gta #hayashii #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "hayashii"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "eHALvN2khFE",
+  "url": "https://www.youtube.com/shorts/eHALvN2khFE",
+  "publicar_em": "2026-12-18T14:00:00Z"
+ },
+ "pulados": []
+}

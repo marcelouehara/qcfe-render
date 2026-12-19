@@ -1,0 +1,39 @@
+{
+ "id": "20261217-2200-896",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1644,296,266,460",
+  "clip_id": "FrigidTrustworthySandwichEleGiggle--VxhrE0GoAHUxrI4",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "thedarkness",
+  "title": "AO VIVO - a noite é ua criansa",
+  "url": "https://www.twitch.tv/thedarkness/clip/FrigidTrustworthySandwichEleGiggle--VxhrE0GoAHUxrI4",
+  "video_id": null,
+  "views": 11,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "thedarkness acha que esta mais facil na corrida",
+   "gancho": "ESTA MAIS FACIL",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "thedarkness acha que esta mais facil na corrida",
+  "legenda": "thedarkness acha que esta mais facil na corrida\n\nCorte da live do thedarkness na Twitch (twitch.tv/thedarkness)\n\n#gta6 #gtavi #gta #thedarkness #cortes",
+  "titulo_yt": "thedarkness acha que esta mais facil na corrida | Thedarkness GTA 6",
+  "descricao_yt": "thedarkness acha que esta mais facil na corrida\n\nCorte da live do thedarkness na Twitch (twitch.tv/thedarkness)\n\n#gta6 #gtavi #gta #thedarkness #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "thedarkness"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

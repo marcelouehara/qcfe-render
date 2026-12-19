@@ -1,0 +1,44 @@
+{
+ "id": "20261218-1400-913",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "AbrasiveBlindingSalmonCclamChamp-tGf1mfY3EMDjxiGg",
+  "duration": 42.304,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "pneu fura",
+  "url": "https://www.twitch.tv/alanzoka/clip/AbrasiveBlindingSalmonCclamChamp-tGf1mfY3EMDjxiGg",
+  "video_id": "2942407120",
+  "views": 5,
+  "vod_offset": 13545,
+  "ia": {
+   "titulo": "Alanzoka teve o pneu da moto furado",
+   "gancho": "OLHA O PNEU DA MOTO",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka teve o pneu da moto furado",
+  "legenda": "Alanzoka teve o pneu da moto furado\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka teve o pneu da moto furado | Alanzoka GTA 6",
+  "descricao_yt": "Alanzoka teve o pneu da moto furado\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "Ovf1HT0mJw4",
+  "url": "https://www.youtube.com/shorts/Ovf1HT0mJw4",
+  "publicar_em": "2026-12-18T20:00:00Z"
+ },
+ "pulados": []
+}
