@@ -1,0 +1,39 @@
+{
+ "id": "20261224-2000-1089",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "WimpyYawningMomThunBeast-7fgHqhNgbSQqvMKZ",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "tentando jogar a missão principal mas as vozes não permitem",
+  "url": "https://www.twitch.tv/cellbit/clip/WimpyYawningMomThunBeast-7fgHqhNgbSQqvMKZ",
+  "video_id": "2942523759",
+  "views": 1,
+  "vod_offset": 42575,
+  "ia": {
+   "titulo": "Cellbit encontrou uma evidência após anos de procura",
+   "gancho": "ELE ENCONTROU UMA EVIDÊNCIA",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit encontrou uma evidência após anos de procura",
+  "legenda": "Cellbit encontrou uma evidência após anos de procura\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit encontrou uma evidência após anos de procura | Cellbit GTA 6",
+  "descricao_yt": "Cellbit encontrou uma evidência após anos de procura\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261223-2000-1062",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "AlertCovertGalagoMrDestructoid-tC_93gyaTlPR7SqH",
+  "duration": 23.402,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "Onde mura mira",
+  "url": "https://www.twitch.tv/alanzoka/clip/AlertCovertGalagoMrDestructoid-tC_93gyaTlPR7SqH",
+  "video_id": "2942407120",
+  "views": 1,
+  "vod_offset": 12437,
+  "ia": {
+   "titulo": "Alanzoka tentando achar onde muda a mira",
+   "gancho": "ONDE MUDA A MIRA",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka tentando achar onde muda a mira",
+  "legenda": "Alanzoka tentando achar onde muda a mira\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka tentando achar onde muda a mira | Alanzoka GTA 6",
+  "descricao_yt": "Alanzoka tentando achar onde muda a mira\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261221-1800-1011",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "GentleSpicyChickpeaGivePLZ-NNDkg9zxcJE9KBS4",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "jogando o jogo mais raso do ano",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/GentleSpicyChickpeaGivePLZ-NNDkg9zxcJE9KBS4",
+  "video_id": null,
+  "views": 4,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "tioorochitwitch mostra banheiro que parece depósito",
+   "gancho": "QUE BANHEIRO É ESSE",
+   "modelo": "gemini-flash-latest"
+  }
+ },
+ "posts": {
+  "titulo": "tioorochitwitch mostra banheiro que parece depósito",
+  "legenda": "tioorochitwitch mostra banheiro que parece depósito\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "tioorochitwitch mostra banheiro que parece depósito | Tioorochitwitch GTA 6",
+  "descricao_yt": "tioorochitwitch mostra banheiro que parece depósito\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

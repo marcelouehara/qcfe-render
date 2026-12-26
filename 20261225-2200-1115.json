@@ -1,0 +1,39 @@
+{
+ "id": "20261225-2200-1115",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "SolidJazzyHummingbirdUncleNox-qSJQk7cdJFUdRnrR",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "cellbit no GTA 6",
+  "url": "https://www.twitch.tv/cellbit/clip/SolidJazzyHummingbirdUncleNox-qSJQk7cdJFUdRnrR",
+  "video_id": "2932191293",
+  "views": 1,
+  "vod_offset": 43368,
+  "ia": {
+   "titulo": "Cellbit fala sobre o novo trampo no jogo",
+   "gancho": "NOVO TRAMPO REVELADO",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit fala sobre o novo trampo no jogo",
+  "legenda": "Cellbit fala sobre o novo trampo no jogo\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit fala sobre o novo trampo no jogo | Cellbit GTA 6",
+  "descricao_yt": "Cellbit fala sobre o novo trampo no jogo\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "20261226-0800-1118",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "",
+  "clip_id": "HelplessDifficultDoveOMGScoots-GTaSmRCDiygocUG8",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "alanzoka",
+  "title": "alanzoka no GTA 6",
+  "url": "https://www.twitch.tv/alanzoka/clip/HelplessDifficultDoveOMGScoots-GTaSmRCDiygocUG8",
+  "video_id": "2935456380",
+  "views": 2,
+  "vod_offset": 3210,
+  "ia": {
+   "titulo": "Alanzoka ajuda o personagem ferido no laboratório",
+   "gancho": "OLHA ISSO ACONTECENDO",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Alanzoka ajuda o personagem ferido no laboratório",
+  "legenda": "Alanzoka ajuda o personagem ferido no laboratório\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes",
+  "titulo_yt": "Alanzoka ajuda o personagem ferido no laboratório | Alanzoka GTA 6",
+  "descricao_yt": "Alanzoka ajuda o personagem ferido no laboratório\n\nCorte da live do alanzoka na Twitch (twitch.tv/alanzoka)\n\n#gta6 #gtavi #gta #alanzoka #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "alanzoka"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "BeZ3pWvG03k",
+  "url": "https://www.youtube.com/shorts/BeZ3pWvG03k",
+  "publicar_em": "2026-12-26T14:00:00Z"
+ },
+ "pulados": []
+}

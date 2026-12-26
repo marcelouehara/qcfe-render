@@ -1,0 +1,39 @@
+{
+ "id": "20261225-2000-1112",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "DiligentQuaintBeaverTheThing--Q46hUK40gHdpGYu",
+  "duration": 30.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "aparentemente eu virei emote global da twitch",
+  "url": "https://www.twitch.tv/cellbit/clip/DiligentQuaintBeaverTheThing--Q46hUK40gHdpGYu",
+  "video_id": "2940654512",
+  "views": 1,
+  "vod_offset": 4506,
+  "ia": {
+   "titulo": "Cellbit fica esperando a Lúcia no carro",
+   "gancho": "ESPERANDO A LÚCIA",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit fica esperando a Lúcia no carro",
+  "legenda": "Cellbit fica esperando a Lúcia no carro\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit fica esperando a Lúcia no carro | Cellbit GTA 6",
+  "descricao_yt": "Cellbit fica esperando a Lúcia no carro\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}

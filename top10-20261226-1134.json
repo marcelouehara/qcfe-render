@@ -1,0 +1,74 @@
+{
+ "id": "top10-20261226-1134",
+ "tipo": "top10",
+ "teste": false,
+ "pulados": [
+  {
+   "clip_id": "ObeseProductiveButterVoHiYo-N2LEUhb-CRh83fUj",
+   "motivo": "so_camera"
+  }
+ ],
+ "status": "ok",
+ "duracao": 409.3,
+ "titulo_yt": "TOP 8 MOMENTOS DE GTA 6 DA SEMANA (20/12 a 26/12) | Tioorochitwitch, Alanzoka e mais",
+ "descricao_yt": "Os 8 momentos mais vistos das lives de GTA 6 da semana (20/12 a 26/12), do #8 ao #1, escolhidos pelas views dos clipes na Twitch.\n\n0:00 Abertura\n0:03 #8 alanzoka: Cripe\n1:05 #7 ster: jason clones a coffee\n1:58 #6 hayashii: É HORA DE COMEÇAR O FIM! | !Kaspersky !Alura !Monster !Pix !Vods\n2:51 #5 cellbit: cellbit no GTA 6\n3:23 #4 ster: ____ is the only person playing this game correctly\n4:16 #3 cellbit: gta enigmas 2\n5:18 #2 alanzoka: turbulencia\n6:11 #1 tioorochitwitch: Joseph Espanta\n\nCréditos (assista às lives):\ntioorochitwitch: https://twitch.tv/tioorochitwitch\nalanzoka: https://twitch.tv/alanzoka\ncellbit: https://twitch.tv/cellbit\nster: https://twitch.tv/ster\nhayashii: https://twitch.tv/hayashii\n\nTodo domingo um TOP 10 novo. Os Shorts diários estão no canal.\n\nMúsica: \"If I Had a Chicken\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/\n\n#gta6 #gtavi #gta #cortes #top10",
+ "youtube": {
+  "status": "ok",
+  "id": "Jm2qPtHEwlM",
+  "url": "https://www.youtube.com/shorts/Jm2qPtHEwlM",
+  "publicar_em": "2026-12-27T21:00:00Z",
+  "capa": {
+   "status": "ok"
+  }
+ },
+ "clipes": [
+  {
+   "pos": 1,
+   "clip_id": "MoldyPlayfulWaffleTF2John-e1aeggDctT_WW0Ug",
+   "streamer": "tioorochitwitch",
+   "views": 807
+  },
+  {
+   "pos": 2,
+   "clip_id": "JazzyAdorableJellyfishPartyTime-sTRgkNrZdC1tsVgt",
+   "streamer": "alanzoka",
+   "views": 595
+  },
+  {
+   "pos": 3,
+   "clip_id": "AmusedCautiousTomatoDoggo-MAY-kVHpCKjiYWUR",
+   "streamer": "cellbit",
+   "views": 71
+  },
+  {
+   "pos": 4,
+   "clip_id": "BoxyNurturingBeefKappa-RMHyzO1_y8VBj7lN",
+   "streamer": "ster",
+   "views": 57
+  },
+  {
+   "pos": 5,
+   "clip_id": "FreezingLongFiddleheadsRalpherZ-y8l7XGLO6_mLwItK",
+   "streamer": "cellbit",
+   "views": 55
+  },
+  {
+   "pos": 6,
+   "clip_id": "SillyCourageousTubersFloof-KLjz5NezkrMMdb-X",
+   "streamer": "hayashii",
+   "views": 25
+  },
+  {
+   "pos": 7,
+   "clip_id": "AggressiveBluePigeonNotLikeThis-7WVCD1ZK7CnQTeDN",
+   "streamer": "ster",
+   "views": 15
+  },
+  {
+   "pos": 8,
+   "clip_id": "PuzzledUninterestedDaikonResidentSleeper-19SsRp_EEj6iF8pj",
+   "streamer": "alanzoka",
+   "views": 11
+  }
+ ]
+}

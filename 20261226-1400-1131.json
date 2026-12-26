@@ -1,0 +1,44 @@
+{
+ "id": "20261226-1400-1131",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "PuzzledPopularClipsdadPMSTwin-B6887mv4VLmHzM2x",
+  "duration": 30.016,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "🔴O SAVE VOLTOU.🔴O CAÇADOR PARANORMAL DO GTA VI ESTÁ DE VOLTA.🔴VAMOOOOO🔴",
+  "url": "https://www.twitch.tv/cellbit/clip/PuzzledPopularClipsdadPMSTwin-B6887mv4VLmHzM2x",
+  "video_id": "2935269602",
+  "views": 1,
+  "vod_offset": 29901,
+  "ia": {
+   "titulo": "Cellbit quer ir para um lugar mais foda no GTA 6",
+   "gancho": "LUGAR MAIS FODA",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit quer ir para um lugar mais foda no GTA 6",
+  "legenda": "Cellbit quer ir para um lugar mais foda no GTA 6\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit quer ir para um lugar mais foda no GTA 6",
+  "descricao_yt": "Cellbit quer ir para um lugar mais foda no GTA 6\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "hbZaQCjsSNM",
+  "url": "https://www.youtube.com/shorts/hbZaQCjsSNM",
+  "publicar_em": "2026-12-26T20:00:00Z"
+ },
+ "pulados": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261220-1600-981",
+ "canal": "qcfe",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1392,168,528,304",
+  "clip_id": "ProductiveCrackyDelicataDuDudu-tVm9eG736-4gsZsX",
+  "duration": 45.0,
+  "gx": 960,
+  "layout": "cam_top",
+  "streamer": "cellbit",
+  "title": "GTA enigmas",
+  "url": "https://www.twitch.tv/cellbit/clip/ProductiveCrackyDelicataDuDudu-tVm9eG736-4gsZsX",
+  "video_id": "2938789341",
+  "views": 2,
+  "vod_offset": 13681,
+  "ia": {
+   "titulo": "Cellbit descobre o presidente suspeito",
+   "gancho": "O PRESIDENTE É SUSPEITO",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Cellbit descobre o presidente suspeito",
+  "legenda": "Cellbit descobre o presidente suspeito\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes",
+  "titulo_yt": "Cellbit descobre o presidente suspeito | Cellbit GTA 6",
+  "descricao_yt": "Cellbit descobre o presidente suspeito\n\nCorte da live do cellbit na Twitch (twitch.tv/cellbit)\n\n#gta6 #gtavi #gta #cellbit #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "cellbit"
+  ]
+ },
+ "youtube": null,
+ "pulados": []
+}
