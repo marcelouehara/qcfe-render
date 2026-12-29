@@ -18,8 +18,8 @@ FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 # em ordem; o nível grátis às vezes devolve 503 (alta demanda) ou 429 (limite): tenta o próximo
 MODELOS = ["gemini-3.5-flash", "gemini-flash-latest", "gemini-flash-lite-latest"]
 
-PROMPT = """Voce escreve titulos de Shorts/TikTok para um canal brasileiro de cortes de GTA 6.
-Streamer: {streamer}.
+PROMPT = """Voce escreve titulos de Shorts/TikTok para um canal brasileiro de cortes de lives de jogos.
+Jogo do corte: {jogo}. Streamer: {streamer}.
 Titulo que um espectador deu ao clipe na Twitch (pode ser lixo, ignore se nao fizer sentido): {twitch!r}
 Fala do streamer no corte (transcricao automatica, pode ter erros; pode estar vazia):
 \"\"\"{fala}\"\"\"
@@ -52,7 +52,7 @@ def gerar(streamer: str, titulo_twitch: str, fala: str, imagens: list[bytes]) ->
     chave = os.environ.get("GEMINI_API_KEY")
     if not chave:
         return None
-    partes = [{"text": PROMPT.format(streamer=streamer, twitch=titulo_twitch or "", fala=fala[:3000])}]
+    partes = [{"text": PROMPT.format(jogo=os.environ.get("JOGO") or "GTA 6", streamer=streamer, twitch=titulo_twitch or "", fala=fala[:3000])}]
     partes += [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}} for i in imagens]
     corpo = json.dumps({"contents": [{"parts": partes}],
                         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7}}).encode()

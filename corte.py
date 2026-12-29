@@ -150,11 +150,20 @@ def achar_cam(video: str, dica: str | None) -> str | None:
     return f"{x:.0f},{y:.0f},{bw:.0f},{bh:.0f}"
 
 
-def titulo(t: str, streamer: str) -> str:
+def jogo(c: dict) -> str:
+    """Jogo do clipe (o n8n do Connexion manda o nome desde 29/12/2026; QCFE e antigos = GTA 6)."""
+    return (c.get("jogo") or "GTA 6").strip()
+
+
+def eh_gta(j: str) -> bool:
+    return "grand theft auto" in j.lower() or "gta" in j.lower()
+
+
+def titulo(t: str, streamer: str, j: str = "GTA 6") -> str:
     """Título do clipe na Twitch (escrito por quem clipou); se for vazio ou só símbolo, usa um padrão."""
     t = re.sub(r"\s+", " ", t or "").strip()
     if len(re.sub(r"[^A-Za-zÀ-ÿ]", "", t)) < 4:
-        return f"{streamer} no GTA 6"
+        return f"{streamer} no {'GTA 6' if eh_gta(j) else j}"
     return t[:90]
 
 
@@ -195,7 +204,8 @@ def compilacao(c: dict, destino: Path, pulados: list) -> dict | None:
             pulados.append({"clip_id": x["clip_id"], "motivo": "so_camera"})
             continue
         seg = Path(f"/tmp/seg_{i}.mp4")
-        ia = renderizar(src, seg, x, titulo(x.get("title", ""), x["streamer"]))
+        os.environ["JOGO"] = jogo(c)
+        ia = renderizar(src, seg, x, titulo(x.get("title", ""), x["streamer"], jogo(c)))
         if not partes:
             ia_principal = ia  # o título do post vem do primeiro trecho da compilação
         partes.append((x, seg))
@@ -208,7 +218,7 @@ def compilacao(c: dict, destino: Path, pulados: list) -> dict | None:
     lista.write_text("".join(f"file '{seg}'\n" for _, seg in partes))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista),
                     "-c", "copy", "-movflags", "+faststart", str(destino)], check=True)
-    return {**c, "title": f"{c['streamer']} no GTA 6: {len(partes)} momentos", "duration": duracao(destino),
+    return {**c, "title": f"{c['streamer']} no {'GTA 6' if eh_gta(jogo(c)) else jogo(c)}: {len(partes)} momentos", "duration": duracao(destino),
             "ia": ia_principal,
             "views": sum(int(x.get("views") or 0) for x, _ in partes),
             "compilacao": [x["clip_id"] for x, _ in partes]}
@@ -219,16 +229,19 @@ def textos(c: dict, titulo_principal: str) -> dict:
     s = c["streamer"]
     nome = s[:1].upper() + s[1:]
     comp = len(c.get("compilacao") or []) > 1
-    generico = titulo_principal.endswith("no GTA 6")
-    t = f"{nome} no GTA 6: {len(c['compilacao'])} momentos da live" if comp and generico else titulo_principal
+    j = jogo(c)
+    gta = eh_gta(j)
+    jn = "GTA 6" if gta else j
+    generico = titulo_principal.endswith(f"no {jn}")
+    t = f"{nome} no {jn}: {len(c['compilacao'])} momentos da live" if comp and generico else titulo_principal
     if (c.get("ia") or {}).get("titulo"):  # título do Gemini, quando deu certo
         t = c["ia"]["titulo"]
     tag = re.sub(r"[^a-z0-9]", "", s.lower())
     legenda = (f"{t}\n\n{'Cortes' if comp else 'Corte'} da live do {s} na Twitch (twitch.tv/{s})\n\n"
-               f"#gta6 #gtavi #gta #{tag} #cortes")
-    titulo_yt = t if "gta" in t.lower() else f"{t} | {nome} GTA 6"
+               + (f"#gta6 #gtavi #gta #{tag} #cortes" if gta else f"#{re.sub(r'[^a-z0-9]', '', j.lower())} #gameplay #{tag} #cortes"))
+    titulo_yt = t if (jn.lower() in t.lower() or (gta and "gta" in t.lower())) else f"{t} | {nome} {jn}"
     return {"titulo": t, "legenda": legenda, "titulo_yt": titulo_yt[:100], "descricao_yt": legenda + " #shorts",
-            "tags": ["gta 6", "gta vi", "gta6", "cortes", s]}
+            "tags": (["gta 6", "gta vi", "gta6", "cortes", s] if gta else [j.lower(), "gameplay", "cortes", "cortes de live", s])}
 
 
 def main():
@@ -260,7 +273,8 @@ def main():
         if cam:
             pulados.append({"clip_id": c["clip_id"], "motivo": "so_camera"})
             continue
-        t = titulo(c.get("title", ""), c["streamer"])
+        t = titulo(c.get("title", ""), c["streamer"], jogo(c))
+        os.environ["JOGO"] = jogo(c)
         ia = renderizar(src, out / f"{jid}.mp4", c, t)
         escolhido = {**c, "title": t, "duration": duracao(out / f"{jid}.mp4"), "ia": ia}
         break
@@ -268,7 +282,7 @@ def main():
     if escolhido:
         escolhido.pop("extras", None)
         cand = next(c for c in job["candidatos"] if c["clip_id"] == escolhido["clip_id"])
-        posts = textos(escolhido, titulo(cand.get("title", ""), escolhido["streamer"]))
+        posts = textos(escolhido, titulo(cand.get("title", ""), escolhido["streamer"], jogo(escolhido)))
         # YouTube pela API (cota ~6 uploads/dia); se falhar (ex.: quotaExceeded) o n8n manda pelo Buffer
         pref = YT_PREFIXO[canal]
         if not job.get("teste") and job.get("youtube_api", True) and os.environ.get(pref + "REFRESH_TOKEN"):
