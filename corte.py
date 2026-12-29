@@ -156,7 +156,8 @@ def jogo(c: dict) -> str:
 
 
 def eh_gta(j: str) -> bool:
-    return "grand theft auto" in j.lower() or "gta" in j.lower()
+    j = j.lower().strip()
+    return j in ("gta 6", "gta vi", "grand theft auto vi")  # GTA V e outros GTAs ficam com o nome proprio
 
 
 def titulo(t: str, streamer: str, j: str = "GTA 6") -> str:
