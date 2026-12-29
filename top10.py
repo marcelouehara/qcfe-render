@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 from pathlib import Path
 
@@ -112,7 +113,7 @@ def _rosto(png: Path):
     return (fx + fw / 2) * 2, (fy + fh / 2) * 2, fw * 2
 
 
-def capa(src: str, out: Path, periodo: str, streamer: str, t: float):
+def capa(src: str, out: Path, periodo: str, streamer: str, t: float, linha: str = "DE GTA 6"):
     """Capa 1280x720: jogo escurecido no fundo, rosto do streamer em close à direita (câmera recortada do quadro do
     momento) e 'TOP 10 / GTA 6 DA SEMANA' à esquerda. Sem câmera detectada, só o texto sobre o quadro."""
     q = Path("/tmp/capa_q.png")
@@ -141,7 +142,7 @@ def capa(src: str, out: Path, periodo: str, streamer: str, t: float):
     d = ImageDraw.Draw(im)
     d.text((48, 50), "TOP 10", font=f(200), fill=VERDE, anchor="la", stroke_width=6, stroke_fill=PRETO)
     d.text((54, 300), "MOMENTOS", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
-    d.text((54, 400), "DE GTA 6", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
+    d.text((54, 400), linha, font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
     d.text((54, 500), "DA SEMANA", font=f(86), fill=BRANCO, anchor="la", stroke_width=5, stroke_fill=PRETO)
     d.text((54, 640), f"#1 {nome(streamer)}  ·  {periodo}", font=f(44), fill=VERDE, anchor="la", stroke_width=4,
            stroke_fill=PRETO)
@@ -190,9 +191,17 @@ def main():
 
     n = len(escolhidos)
     ranking = list(enumerate(escolhidos, start=1))  # 1 = mais visto
+    # 29/12/2026: o Connexion passou a ter outros jogos; texto "de GTA 6" so quando o TOP inteiro for de GTA 6
+    jogos = []
+    for c, _ in escolhidos:
+        j = corte.jogo(c)
+        j = "GTA 6" if corte.eh_gta(j) else j
+        if j not in jogos:
+            jogos.append(j)
+    so_gta = jogos == ["GTA 6"]
     partes, capitulos, t = [], [], 0.0
     png = tmp / "abertura.png"
-    card_png(png, "CONNEXION CORTES GTA VI", f"TOP {n}", f"MOMENTOS DA SEMANA · {periodo}")
+    card_png(png, "CONNEXION CORTES GTA VI" if so_gta else "CONNEXION CORTES", f"TOP {n}", f"MOMENTOS DA SEMANA · {periodo}")
     seg = tmp / "seg_abertura.mp4"
     segmento_card(png, ABERTURA, seg)
     partes.append(seg)
@@ -224,18 +233,19 @@ def main():
             "-movflags", "+faststart", str(video))
     um = ranking[0][1]
     jpg = out / f"{jid}.jpg"
-    capa(um[1], jpg, periodo, um[0]["streamer"], momento(um[0]))
+    capa(um[1], jpg, periodo, um[0]["streamer"], momento(um[0]), "DE GTA 6" if so_gta else "DAS LIVES")
 
     streamers = sorted({c["streamer"] for _, (c, _) in ranking}, key=lambda s: -sum(
         int(c.get("views") or 0) for _, (c, _) in ranking if c["streamer"] == s))
     destaque = ", ".join(s.rstrip("_").capitalize() for s in streamers[:2])
-    titulo_yt = f"TOP {n} MOMENTOS DE GTA 6 DA SEMANA ({periodo}) | {destaque} e mais"[:100]
-    desc = (f"Os {n} momentos mais vistos das lives de GTA 6 da semana ({periodo}), do #{n} ao #1, escolhidos pelas views dos "
+    titulo_yt = f"TOP {n} MOMENTOS {'DE GTA 6' if so_gta else 'DAS LIVES'} DA SEMANA ({periodo}) | {destaque} e mais"[:100]
+    desc = (f"Os {n} momentos mais vistos das lives {'de GTA 6' if so_gta else '(' + ', '.join(jogos) + ')'} da semana ({periodo}), do #{n} ao #1, escolhidos pelas views dos "
             f"clipes na Twitch.\n\n" + "\n".join(f"{tempo(s)} {nome_}" for s, nome_ in capitulos) +
             "\n\nCréditos (assista às lives):\n" + "\n".join(f"{s}: https://twitch.tv/{s}" for s in streamers) +
             "\n\nTodo domingo um TOP 10 novo. Os Shorts diários estão no canal.\n\n" +
-            (CREDITO_MUSICA + "\n\n" if com_musica else "") + "#gta6 #gtavi #gta #cortes #top10")
-    tags = ["gta 6", "gta vi", "gta 6 momentos", "top 10 gta 6", "cortes gta 6", "melhores momentos gta 6"] + streamers
+            (CREDITO_MUSICA + "\n\n" if com_musica else "") + ("#gta6 #gtavi #gta #cortes #top10" if so_gta else "#cortes #top10 #gameplay " + " ".join("#" + re.sub(r"[^a-z0-9]", "", j.lower()) for j in jogos[:4])))
+    tags = (["gta 6", "gta vi", "gta 6 momentos", "top 10 gta 6", "cortes gta 6", "melhores momentos gta 6"] if so_gta else
+            ["top 10", "melhores momentos", "cortes de live", "gameplay"] + [j.lower() for j in jogos[:6]]) + streamers
     yt = None
     if not job.get("teste") and os.environ.get("YT_CONNEXION_REFRESH_TOKEN"):
         import youtube
