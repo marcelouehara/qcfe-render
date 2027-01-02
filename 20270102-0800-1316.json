@@ -1,0 +1,45 @@
+{
+ "id": "20270102-0800-1316",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "DullSuaveCattleFeelsBadMan-s7UfkQ0uV4ysHpF2",
+  "duration": 17.066667,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "ciclistinha",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/DullSuaveCattleFeelsBadMan-s7UfkQ0uV4ysHpF2",
+  "video_id": null,
+  "views": 3,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "Tioorochi encontra um ciclista no GTA 6 e perde a paciência",
+   "gancho": "CICLISTA DE CAPACETINHO",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Tioorochi encontra um ciclista no GTA 6 e perde a paciência",
+  "legenda": "Tioorochi encontra um ciclista no GTA 6 e perde a paciência\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "Tioorochi encontra um ciclista no GTA 6 e perde a paciência",
+  "descricao_yt": "Tioorochi encontra um ciclista no GTA 6 e perde a paciência\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "CdL7hmNFQBo",
+  "url": "https://www.youtube.com/shorts/CdL7hmNFQBo",
+  "publicar_em": "2027-01-02T14:00:00Z"
+ },
+ "pulados": []
+}

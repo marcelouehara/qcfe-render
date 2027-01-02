@@ -1,0 +1,45 @@
+{
+ "id": "20270102-1400-1330",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "TangibleCalmScallionWow-3SY0KbTsjkvvNv-A",
+  "duration": 30.016,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "jogando o jogo mais raso do ano",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/TangibleCalmScallionWow-3SY0KbTsjkvvNv-A",
+  "video_id": null,
+  "views": 2,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "tioorochitwitch decide mijar em um recipiente na live",
+   "gancho": "ISSO É POR AMOR",
+   "modelo": "gemini-3.5-flash"
+  }
+ },
+ "posts": {
+  "titulo": "tioorochitwitch decide mijar em um recipiente na live",
+  "legenda": "tioorochitwitch decide mijar em um recipiente na live\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "tioorochitwitch decide mijar em um recipiente na live | Tioorochitwitch GTA 6",
+  "descricao_yt": "tioorochitwitch decide mijar em um recipiente na live\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "UKy-CKguRuU",
+  "url": "https://www.youtube.com/shorts/UKy-CKguRuU",
+  "publicar_em": "2027-01-02T20:00:00Z"
+ },
+ "pulados": []
+}

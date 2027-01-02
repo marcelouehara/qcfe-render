@@ -1,0 +1,50 @@
+{
+ "id": "20270101-0800-1288",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "BrainyConsiderateGerbilSuperVinlin-MyS7Ytuqg3Y3UaeS",
+  "duration": 30.016,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "jogando o jogo mais raso do ano",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/BrainyConsiderateGerbilSuperVinlin-MyS7Ytuqg3Y3UaeS",
+  "video_id": null,
+  "views": 3,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "Otioorochitwitch jogando GTA 6 e explicando a missao",
+   "gancho": "VAMOS LA",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Otioorochitwitch jogando GTA 6 e explicando a missao",
+  "legenda": "Otioorochitwitch jogando GTA 6 e explicando a missao\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "Otioorochitwitch jogando GTA 6 e explicando a missao",
+  "descricao_yt": "Otioorochitwitch jogando GTA 6 e explicando a missao\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "BC6VnKlCW0A",
+  "url": "https://www.youtube.com/shorts/BC6VnKlCW0A",
+  "publicar_em": "2027-01-01T14:00:00Z"
+ },
+ "pulados": [
+  {
+   "clip_id": "SourTolerantSparrowDoritosChip-4kJ7JN8Kkeb-RuOf",
+   "motivo": "so_camera"
+  }
+ ]
+}

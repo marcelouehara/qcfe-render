@@ -1,0 +1,45 @@
+{
+ "id": "20270101-1400-1304",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "DirtyDifficultRamenYee-qpJ-qwmozXs2dWJN",
+  "duration": 36.333333,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "Pardal 😭",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/DirtyDifficultRamenYee-qpJ-qwmozXs2dWJN",
+  "video_id": null,
+  "views": 3,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "Tioorochitwitch pega o passarinho no GTA 6",
+   "gancho": "OLHA ESSE PASSARINHO",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Tioorochitwitch pega o passarinho no GTA 6",
+  "legenda": "Tioorochitwitch pega o passarinho no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "Tioorochitwitch pega o passarinho no GTA 6",
+  "descricao_yt": "Tioorochitwitch pega o passarinho no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "m7d_OMo3kXs",
+  "url": "https://www.youtube.com/shorts/m7d_OMo3kXs",
+  "publicar_em": "2027-01-01T20:00:00Z"
+ },
+ "pulados": []
+}

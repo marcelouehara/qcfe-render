@@ -1,0 +1,45 @@
+{
+ "id": "20270102-1000-1325",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "ExquisiteFastIcecreamSoonerLater-LjiMdCjgEPIiHypW",
+  "duration": 44.996,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "eiiii",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/ExquisiteFastIcecreamSoonerLater-LjiMdCjgEPIiHypW",
+  "video_id": null,
+  "views": 3,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "Tioorochitwitch sofre karma instantâneo no GTA 6",
+   "gancho": "KARMA INSTÂNTINEO",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Tioorochitwitch sofre karma instantâneo no GTA 6",
+  "legenda": "Tioorochitwitch sofre karma instantâneo no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "Tioorochitwitch sofre karma instantâneo no GTA 6",
+  "descricao_yt": "Tioorochitwitch sofre karma instantâneo no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "5dhgRfLDo1k",
+  "url": "https://www.youtube.com/shorts/5dhgRfLDo1k",
+  "publicar_em": "2027-01-02T16:00:00Z"
+ },
+ "pulados": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": "20270101-1000-1298",
+ "canal": "connexion",
+ "status": "ok",
+ "teste": false,
+ "clip": {
+  "cam": "1520,440,396,224",
+  "clip_id": "BusyBombasticAxeFreakinStinkin-NB1AxEwFisu54CjY",
+  "duration": 30.016,
+  "gx": 960,
+  "jogo": "GTA 6",
+  "layout": "cam_top",
+  "streamer": "tioorochitwitch",
+  "title": "IFOOD",
+  "url": "https://www.twitch.tv/tioorochitwitch/clip/BusyBombasticAxeFreakinStinkin-NB1AxEwFisu54CjY",
+  "video_id": null,
+  "views": 3,
+  "vod_offset": null,
+  "ia": {
+   "titulo": "Tioorochitwitch reclama do motociclista sem capacete no GTA 6",
+   "gancho": "FALTOU O CAPACETE",
+   "modelo": "gemini-flash-lite-latest"
+  }
+ },
+ "posts": {
+  "titulo": "Tioorochitwitch reclama do motociclista sem capacete no GTA 6",
+  "legenda": "Tioorochitwitch reclama do motociclista sem capacete no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes",
+  "titulo_yt": "Tioorochitwitch reclama do motociclista sem capacete no GTA 6",
+  "descricao_yt": "Tioorochitwitch reclama do motociclista sem capacete no GTA 6\n\nCorte da live do tioorochitwitch na Twitch (twitch.tv/tioorochitwitch)\n\n#gta6 #gtavi #gta #tioorochitwitch #cortes #shorts",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta6",
+   "cortes",
+   "tioorochitwitch"
+  ]
+ },
+ "youtube": {
+  "status": "ok",
+  "id": "b0lYg7eAE1s",
+  "url": "https://www.youtube.com/shorts/b0lYg7eAE1s",
+  "publicar_em": "2027-01-01T16:00:00Z"
+ },
+ "pulados": [
+  {
+   "clip_id": "CharmingCallousWrenKappaWealth-us-dlaLlb24_E5tI",
+   "motivo": "so_camera"
+  }
+ ]
+}
